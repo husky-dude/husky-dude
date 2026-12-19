@@ -53,8 +53,6 @@ const me = {
 
 <img src="https://streak-stats.demolab.com?user=husky-dude&theme=dark&background=000000&ring=39ff88&fire=39ff88&currStreakLabel=39ff88&hide_border=true" alt="streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=husky-dude&bg_color=000000&color=39ff88&line=39ff88&point=ffffff&area=true&hide_border=true" alt="activity graph"/>
-
 </div>
 
 ---
